@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Stackly Interior Design</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="Assets/stackly_logo_coffee_brown.webp" alt="Stackly Logo">
+      </a>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-link-mobile"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+        <li class="nav-link-mobile"><a href="signup.html" class="btn btn-secondary btn-sm">Sign Up</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== LOGIN FORM ===== -->
+  <section class="auth-page">
+    <div class="auth-container">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Log in to your Stackly account</p>
+
+      <form onsubmit="return validateLogin()">
+        <!-- Email -->
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="loginEmail" placeholder="Enter your Gmail address" oninput="checkEmail(this, 'loginEmailError')" required>
+          <div class="error-msg" id="loginEmailError"></div>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label>Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <i class="fas fa-eye toggle-password" onclick="togglePassword('loginPassword', this)"></i>
+          </div>
+          <div class="error-msg" id="loginPasswordError"></div>
+        </div>
+
+        <!-- Forgot Password -->
+        <div class="forgot-password">
+          <a href="404.html">Forgot Password?</a>
+        </div>
+
+        <!-- Role -->
+        <div class="form-group">
+          <label>Login As</label>
+          <select id="loginRole">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn-primary">Log In</button>
+
+        <div class="auth-link">
+          Don't have an account? <a href="signup.html">Sign Up</a>
+        </div>
+
+        <div class="go-back-home">
+          <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <button id="scrollTop" class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>

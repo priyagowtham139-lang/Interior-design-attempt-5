@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Stackly Interior Design</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="Assets/stackly_logo_coffee_brown.webp" alt="Stackly Logo">
+      </a>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li class="nav-link-mobile"><a href="login.html" class="btn btn-secondary btn-sm">Login</a></li>
+        <li class="nav-link-mobile"><a href="signup.html" class="btn btn-secondary btn-sm">Sign Up</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you. Get in touch with our team today.</p>
+  </section>
+
+  <!-- ===== SECTION 1: CONTACT INFO & FORM ===== -->
+  <section class="section" style="background: #fff;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Get in Touch</h2>
+        <p>Have a question or ready to start your project? Reach out to us.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info fade-in">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Our Location</h4>
+              <p><br> Chinna Tirupati Salem 636455</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone Number</h4>
+              <p>0427-289635</p>
+              <p>9976527236/p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Address</h4>
+              <p>hello@stacklydesign.com</p>
+              <p>support@stacklydesign.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+              <p>Saturday: 10:00 AM - 4:00 PM</p>
+              <p>Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="footer-social" style="margin-top: 15px;">
+            <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <form class="contact-form fade-in" onsubmit="return validateContactForm()">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="contactName" placeholder="Enter your full name" oninput="validateNameInput(this)" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="contactEmail" placeholder="Enter your Gmail address" required>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Inquiry</option>
+              <option>Design Consultation</option>
+              <option>Project Quote</option>
+              <option>Partnership</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your project or inquiry..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: MAP ===== -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Find Us</h2>
+        <p>Visit our studio in the heart of Salem</p>
+      </div>
+      <div class="contact-map fade-in" style="padding: 0; overflow: hidden;">
+        <iframe src="https://maps.google.com/maps?q=Chinna%20Tirupati%20Salem%20Tamilnadu%20636455&output=embed" width="100%" height="100%" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: FAQ ===== -->
+  <section class="section" style="background: #fff;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to common questions</p>
+      </div>
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="service-card fade-in" style="text-align: left; margin-bottom: 15px; padding: 25px;">
+          <h3 style="display: flex; justify-content: space-between; cursor: pointer; font-size: 1.1rem;">
+            What is the typical timeline for a project?
+            <i class="fas fa-chevron-down" style="color: #8B5E3C; transition: transform 0.3s;"></i>
+          </h3>
+          <p style="margin-top: 15px; display: none;">Project timelines vary based on scope and complexity. A typical room design takes 4-6 weeks, while full home designs may take 3-6 months. We'll provide a detailed timeline during our initial consultation.</p>
+        </div>
+        <div class="service-card fade-in" style="text-align: left; margin-bottom: 15px; padding: 25px;">
+          <h3 style="display: flex; justify-content: space-between; cursor: pointer; font-size: 1.1rem;">
+            Do you work within a specific budget?
+            <i class="fas fa-chevron-down" style="color: #8B5E3C; transition: transform 0.3s;"></i>
+          </h3>
+          <p style="margin-top: 15px; display: none;">Yes, we tailor our designs to your budget. Whether you're looking for affordable updates or luxury transformations, we'll create a plan that maximizes your investment.</p>
+        </div>
+        <div class="service-card fade-in" style="text-align: left; margin-bottom: 15px; padding: 25px;">
+          <h3 style="display: flex; justify-content: space-between; cursor: pointer; font-size: 1.1rem;">
+            Do you offer virtual consultations?
+            <i class="fas fa-chevron-down" style="color: #8B5E3C; transition: transform 0.3s;"></i>
+          </h3>
+          <p style="margin-top: 15px; display: none;">Absolutely! We offer both in-person and virtual consultations via video call, making our services accessible no matter where you're located.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: CTA ===== -->
+  <section class="section" style="background: linear-gradient(135deg, #f5f0eb, #e8ddd0);">
+    <div class="container" style="text-align: center;">
+      <div class="fade-in">
+        <h2 style="font-size: 2.5rem; color: #2c1810; margin-bottom: 20px;">Let's Create Something Beautiful</h2>
+        <p style="color: #666; font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px;">Book your free consultation today and take the first step toward the space of your dreams.</p>
+        <a href="signup.html" class="btn btn-primary">Get Started Free</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid footer-main">
+      <div class="footer-about">
+        <a href="index.html" class="logo footer-logo-click">
+          <img src="Assets/stackly_logo_coffee_brown.webp" alt="Stackly Logo">
+        </a>
+        <p>Stackly is a premier interior design studio dedicated to creating beautiful, functional spaces that inspire and delight.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="services.html">Residential Design</a></li>
+          <li><a href="services.html">Commercial Design</a></li>
+          <li><a href="services.html">Furniture Selection</a></li>
+          <li><a href="services.html">Lighting Design</a></li>
+          <li><a href="services.html">Color Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-address">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Chinna Tirupati Salem 636455</p>
+        <p><i class="fas fa-phone"></i> 0427-289635</p>
+        <p><i class="fas fa-envelope"></i> hello@stacklydesign.com</p>
+        <p><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Interior Design. All rights reserved.</p>
+      <p><a href="signup.html" style="color: #8B5E3C;">Privacy Policy</a> | <a href="signup.html" style="color: #8B5E3C;">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll('.service-card h3').forEach(header => {
+      header.addEventListener('click', function() {
+        const content = this.nextElementSibling;
+        const icon = this.querySelector('i');
+        if (content.style.display === 'none' || !content.style.display) {
+          content.style.display = 'block';
+          icon.style.transform = 'rotate(180deg)';
+        } else {
+          content.style.display = 'none';
+          icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+
+    function validateNameInput(input) {
+      if (/[0-9]/.test(input.value)) {
+        alert('Only alphabets are allowed in the name field.');
+        input.value = input.value.replace(/[0-9]/g, '');
+      }
+    }
+
+    function validateContactForm() {
+      const name = document.getElementById('contactName').value.trim();
+      if (/[0-9]/.test(name)) {
+        alert('Only alphabets are allowed in the name field.');
+        return false;
+      }
+      const email = document.getElementById('contactEmail').value.trim();
+      if (!email.endsWith('@gmail.com')) {
+        alert('Only Gmail IDs are allowed.');
+        return false;
+      }
+      if (!confirm('Are you sure you want to send this message?')) {
+        return false;
+      }
+      alert('Thank you for your message!');
+      return true;
+    }
+  </script>
+</body>
+</html>
